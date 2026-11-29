@@ -6,7 +6,7 @@ description: 林永章，陶藝工作者。以柴燒、茶器與釉藥實驗為�
 # 林永章 
 ### Lin Yung-Chang (Nick)
 
-![林永章|400](lin-yung-chang-pottery.webp)
+![[lin-yung-chang-pottery.webp|400]]
 
 指尖與泥土的對話，位元與日常的紀錄。
 
