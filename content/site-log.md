@@ -9,6 +9,29 @@ description: Still Whispers 網站優化與待辦清單
 紀錄「靜觀微語」數位圖書館的建置過程、技術參數與結構更動。
 
 ---
+> [!abstract]- 📅 2026-11-29 | 全站健檢修復與導覽重排（方案 B）
+> - **🩺 全站健檢 (Site Audit)**
+>     - 線上實測桌機／手機兩種尺寸，並靜態掃描 `content/`（49 篇 .md、94 個素材）的 frontmatter、wikilink、圖片引用。
+> - **🔗 連結與語法修復 (Link Fix)**
+>     - **頁尾建構日誌 404**：`Footer` 連結 `site-log` 為相對路徑，子頁會解析成 `/notes/site-log` 等 404 → 改為 `/site-log`。
+>     - **`/Library/Library` 壞連結**：移除 Library 索引頁底部多餘的「查看完整書籍列表」。
+>     - **圖片寬度失效**：`![alt|400](檔名)` 是標準 Markdown，Quartz 不認 `|400`，圖片以全寬顯示 → 改為 `![[檔名|400]]`（about、Incubation）。
+>     - **表格 wikilink 跳脫**：`open-call/index` 表格統一使用 `\|`。
+> - **🔒 隱私清理 (Privacy)**
+>     - 移除文章中指向未公開私人筆記的死連結。
+>     - 本日誌 11-14 區塊改寫為不具名表述，避免重新曝光已清除的地點詞。
+> - **🧭 導覽重排 (Navigation · 方案 B)**
+>     - **順序**：關於作者 → 作品典藏 → 書籍文獻 → 展覽經歷 → 工作筆記（子資料夾：設備維護、徵件規格）。
+>     - **側欄精簡名**：`mapFn` 依 `slugSegment` 指定 4 字名稱，各頁 frontmatter `title` 不動，SEO 標題保留。
+>     - **首頁導覽表**：表頭直接作為連結，說明統一 4＋4 字並置中；補上原本缺漏的「展覽經歷」入口，子資料夾連結移至表格下方。
+> - **⚠️ 踩坑紀錄 (Pitfall)**
+>     - 原本想在 `sortFn` 加「日期檔案新到舊」，但自訂的 `explorer.inline.ts` 截斷邏輯已預設「升冪排序 → 取最後 N 筆 → 反向」＝最新在上；再改降冪會變成顯示最舊 5 篇 → 撤回。
+>     - 本地 `npx quartz build` 會 heap OOM，改用 `node ./quartz/bootstrap-cli.mjs build --concurrency=1` 可正常建置（約 5 秒）。
+> - **📋 待辦 (Todo)**
+>     - Cloudflare → Scrape Shield 關閉 **Email Address Obfuscation**（SPA 換頁後信箱會變 `[email protected]`）。
+>     - `[!multi-column]` callout 在 Quartz 未支援（17 頁），需補 CSS。
+>     - Library 13 處作者 wikilink 無對應頁面。
+
 > [!abstract]- 📅 2026-11-14 | GSC 數據盤點、HTTPS 治理與署名政策定調
 > - **📊 流量基線建立 (Search Console Baseline)**
 >     - **首次完整匯出分析**：2026-01-27 → 2026-11-10 共 288 天，建立後續對照的基準線。
