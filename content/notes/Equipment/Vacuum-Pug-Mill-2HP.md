@@ -61,11 +61,15 @@ title: ・2HP真空練土機與油品
 
 > [!multi-column]
 > > [!abstract] 首選規格：R100
+> >
 > > ![[Vacuum-Pug-Mill-2HP-CPC-R100.webp|150]]
+> >
 > > **中油 CPC R100**：真空度最穩定，抗乳化性最強，最能對應練土機的高水氣環境。
 > 
 > > [!abstract] 替代方案：R68
+> >
 > > ![[Vacuum-Pug-Mill-2HP-CPC-R68.webp|150]]
+> >
 > > **中油 CPC R68**：技術折衷方案，零售通路極易取得，適合工作室小量頻繁保養。
 
 ---

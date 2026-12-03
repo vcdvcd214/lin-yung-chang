@@ -17,13 +17,17 @@ description: 林永章陶藝作品索引。收錄柴燒、瓷土鈷釉與茶器�
 
 > [!multi-column]
 > > [!abstract] 2024 ｜ 生命之源系列
+> >
 > > ![[2024-source-of-life-awakening-frequency-1775790563664.webp|300]]
+> >
 > > **[[2024-source-of-life-awakening-frequency|生命之源：甦醒的頻率]]**
 > > 瓷土、鈷釉、柴燒 ｜ 18 × 18 × 19 cm
 > > 2026 南投縣陶藝學會聯展《躍馬奔騰》
 >
 > > [!abstract] 2015 ｜ 南投燒
+> >
 > > ![[20150816-Incubation-01.webp|300]]
+> >
 > > **[[20150816-Incubation|Incubation 孵]]**
 > > 柴燒、落灰火刺 ｜ 異形卵系列
 > > 2015 南投陶展示館
