@@ -20,18 +20,16 @@ description: 林永章，陶藝工作者。長年觀察柴燒、手作茶器與�
 
 ---
 
-### 🗓️ 2026 賽事回顧 (Exhibition Circuit · 2026 Recap)
+### 🗓️ 2027 賽事與徵件 (2027 Exhibition Circuit)
 
-> [!tip] **🆕 2027 賽事與申請展已起跑（已公告／收件中）**
-> - **2027-01-20 止**：[[notes/open-call/national-art-exhibition|2027 全國美術展]]（雕塑／綜合媒材，01/06 起線上報名）
-> - **2027-01-29 止**：[[notes/open-call/mino-ceramics-exhibition|第 14 回美濃國際陶瓷器展]]（日本，免費線上報名中）
-> - **2027-02-01 止**：[[notes/open-call/yingge-exhibition-application|鶯歌陶博館 2028 申請展]]（個展／聯展／策展，收件中）
-> - **2027-03-31 止**：[[notes/open-call/taiwan-ceramics-award|2027 臺灣陶藝獎]]（創作獎／實用獎，03/01 起線上報名）
+| 截止日 | 賽事／申請展 | 狀態 | 規格重點 |
+| :--- | :--- | :--- | :--- |
+| **2027-01-20** | **[[notes/open-call/national-art-exhibition\|2027 全國美術展]]** | 🆕 01/06 開報 | 雕塑／綜合媒材，金牌 25 萬 |
+| **2027-01-29** | **[[notes/open-call/mino-ceramics-exhibition\|第 14 回美濃國際陶瓷器展]]** | 🔥 徵件中 | 日本多治見，免費線上報名 |
+| **2027-02-01** | **[[notes/open-call/yingge-exhibition-application\|鶯歌陶博館 2028 申請展]]** | 🔥 徵件中 | 個展／聯展／策展（2028 檔期） |
+| **2027-03-31** | **[[notes/open-call/taiwan-ceramics-award\|2027 臺灣陶藝獎]]** | 🆕 03/01 開報 | 創作獎 30 萬／實用獎 15 萬 |
 
-> [!tip] **年度節奏備忘**
-> 2026 徵件季已結束（3–6 月）。點擊賽事名稱可查看**常態規格工具書**（重量、尺寸、照片要求），規格每年變動不大，可直接對位下一年度。
-
-> [!abstract]- 📅 2026 徵件季總覽（點擊展開）
+> [!abstract]- 📦 2026 徵件歸檔＆常態規格對照（2027 Q1 陸續更新，點擊展開）
 > | 期間 | 賽事官方全稱 (Official Name) | 中文名 | 規格備忘 |
 > | :--- | :--- | :--- | :--- |
 > | **03-04月** | **[[notes/open-call/huangsi-art-exhibition\|Huang-Si Art Exhibition]]** | 磺溪美展 | 新作對位 (113年後) |
