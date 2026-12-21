@@ -32,7 +32,7 @@ description: 林永章，陶藝工作者。長年觀察柴燒、手作茶器與�
 > [!abstract]- 📦 2026 徵件歸檔＆常態規格對照（2027 Q1 陸續更新，點擊展開）
 > | 期間 | 賽事官方全稱 (Official Name) | 中文名 | 規格備忘 |
 > | :--- | :--- | :--- | :--- |
-> | **03-04月** | **[[notes/open-call/huangsi-art-exhibition\|Huang-Si Art Exhibition]]** | 磺溪美展 | 新作對位 (113年後) |
+> | **03-04月** | **[[notes/open-call/huangsi-art-exhibition\|Huang-Si Art Exhibition]]** | 磺溪美展 | 限新作年份 (113年後) |
 > | **04/01-15** | **[[notes/open-call/da-dun-fine-arts-exhibition\|Da Dun Fine Arts Exhibition]]** | 臺中市大墩美展 | 重量上限 200kg |
 > | **05/15** | **[[notes/open-call/hsinchu-art-exhibition\|Hsinchu Art Exhibition]]** | 新竹美展 | — |
 > | **05/19止** | **[[notes/open-call/taiwan-green-craft\|Taiwan Green Craft]]** | 臺灣綠工藝 | — |

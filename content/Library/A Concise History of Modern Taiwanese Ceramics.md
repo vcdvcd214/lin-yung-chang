@@ -1,5 +1,6 @@
 ---
 title: "台灣現代陶藝簡史 | A Concise History of Modern Taiwanese Ceramics"
+description: "謝東山《台灣現代陶藝簡史》（鶯歌陶博館，2007）典藏筆記，梳理台灣陶藝從實用陶瓷轉向陶藝創作的歷史脈絡，邱煥堂審校。"
 tags:
   - books
   - 陶藝經典

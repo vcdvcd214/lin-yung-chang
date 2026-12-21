@@ -1,5 +1,6 @@
 ---
 title: "Casa BRUTUS 2015年10月號：ルーシー・リーと私の好きな器 | Lucie Rie and My Favorite Ceramics"
+description: "《Casa BRUTUS》2015 年 10 月號 Lucie Rie 特集典藏筆記，記錄這本雜誌如何成為林永章從欣賞者轉為實踐者的陶藝啟蒙書。"
 tags:
   - books
   - 陶藝經典

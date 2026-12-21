@@ -39,6 +39,7 @@ const commonExplorer = Component.Explorer({
   title: "🏺 全站導覽",
   folderClickBehavior: "link",
   sortFn: explorerSortFn,
+  filterFn: (node) => node.slugSegment !== "tags" && node.slugSegment !== "site-log",
   limitPerFolder: 5,
   // 這些資料夾不截斷：SEO 頁面（open-call）、書庫（Library）
   noLimitFolders: ["Library", "open-call"],

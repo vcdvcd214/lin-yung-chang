@@ -1,0 +1,8 @@
+# Antigravity / agent 掃描排除（避免陷進巨大目錄）
+node_modules/
+public/
+.git/
+.quartz-cache/
+package-lock.json
+tsconfig.tsbuildinfo
+*.map
