@@ -8,6 +8,8 @@ tags:
   - 徵件
   - 進度管理
   - 展覽動態
+aliases:
+  - notes/open-call/pingtung-awards
 ---
 
 # 🎨 2026 屏東獎 (Pingtung Awards)

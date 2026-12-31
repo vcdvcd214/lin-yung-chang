@@ -3,6 +3,8 @@ title: "2026 南瀛獎競賽動態"
 description: "2026 南瀛獎徵件時程備忘：線上報名 6/1–6/30，複審送件 7/24–7/26，展期 8/29–10/25。2026 已截止。"
 date: 2026-04-22
 tags: [展覽動態, 南瀛獎, 徵件紀錄]
+aliases:
+  - notes/open-call/nanying-award
 ---
 # 🎨 2026 南瀛獎 (Nanying Award)
 

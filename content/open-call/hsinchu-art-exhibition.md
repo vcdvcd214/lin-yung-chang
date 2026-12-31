@@ -3,6 +3,8 @@ title: "第 25 屆新竹美展徵件進度"
 description: "第 25 屆新竹美展（2026）徵件時程備忘：線上徵件 4/7–5/15（延長），複審 6 月中旬送件。2026 已截止。"
 date: 2026-04-17
 tags: [美展, 新竹美展, 徵件, 進度管理]
+aliases:
+  - notes/open-call/hsinchu-art-exhibition
 ---
 
 # 🎨 第 25 屆新竹美展

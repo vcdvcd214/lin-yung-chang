@@ -9,6 +9,19 @@ description: Still Whispers 網站優化與待辦清單
 紀錄「靜觀微語」數位圖書館的建置過程、技術參數與結構更動。
 
 ---
+> [!abstract]- 📅 2026-12-31 | 徵件專區升格一級目錄（open-call/）與 2027 國際駐村更新
+> - **📂 目錄升格與 SEO 轉址**：將 `content/notes/open-call/` 整體移至一級目錄 `content/open-call/`，16 支頁面全數補上 `aliases: [notes/open-call/...]` 由 Quartz `AliasRedirects` 產出舊網址轉址頁，避免 404 與權重流失。
+> - **🧭 首頁與側欄調整**：首頁主導覽列新增「🗓️ 徵件規格」為一級入口；側欄排序將 `open-call` 置於 `exhibitions` 正下方；全站 6 支內部引用檔同步更新為 `open-call/...`。
+> - **🌍 國際駐村快訊**：核實並新增荷蘭 `Rijksakademie Residency 2028`（2027-01-01～02-01）與哥倫比亞 `VIRREINA Open Call 2027`（～2027-01-15）至 `open-call/index.md`。
+
+> [!abstract]- 📅 2026-12-21 | 側欄精簡、用語清理與 GSC 點閱率優化
+> - **🧭 側欄精簡**：於 `quartz.layout.ts` 的 `Explorer` 新增 `filterFn` 隱藏 `site-log`（保留頁尾入口）。
+> - **✍️ 用語修正**：全站 22 頁移除生硬「對位」用語改為自然白話（保留入選作品名《第一對位》）。
+> - **📈 GSC 追蹤與 CTR 優化**（28 天基線：35 點擊 / 508 曝光 / CTR 6.9% / 排名 7.7）：
+>     - 新增 `content/tags/pottery.md` 覆蓋預設標籤標題，搶救 120 曝光／0 點擊的 `/tags/pottery`。
+>     - 優化 4 本高曝光書目（《釉藥學 GLAZE》《陶藝防裂技法》《陶藝學》《陶藝技法 1·2·3》）與 2 篇徵件中頁面（全國美展、陶博館申請展）的標題與摘要。
+>     - 納入 12/20 建置之 `notes/open-call/archive-2026.md` 與批次補齊的頁面 `description`。
+
 > [!abstract]- 📅 2026-11-29 | 全站健檢修復與導覽重排（方案 B）
 > - **🩺 全站健檢 (Site Audit)**
 >     - 線上實測桌機／手機兩種尺寸，並靜態掃描 `content/`（49 篇 .md、94 個素材）的 frontmatter、wikilink、圖片引用。

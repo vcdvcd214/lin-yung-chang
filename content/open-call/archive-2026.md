@@ -6,6 +6,8 @@ tags:
   - 徵件紀錄
   - 年度封存
   - 展覽動態
+aliases:
+  - notes/open-call/archive-2026
 ---
 
 # 📦 2026 年度徵件季封存

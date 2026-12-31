@@ -11,9 +11,9 @@ const explorerSortFn = (a, b) => {
     "Gallery",
     "Library",
     "exhibitions",
+    "open-call",
     "notes",
     "Equipment",
-    "open-call",
   ]
 
   // 資料夾一律排在檔案前面

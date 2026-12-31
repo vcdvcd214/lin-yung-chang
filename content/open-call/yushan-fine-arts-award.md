@@ -9,6 +9,8 @@ tags:
   - 陶藝
   - 徵件簡章
   - 參考頁面
+aliases:
+  - notes/open-call/yushan-fine-arts-award
 ---
 # 🏆 南投縣玉山美術獎
 > **Official Name:** Nantou County Yushan Fine Arts Award

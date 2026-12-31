@@ -4,6 +4,8 @@ description: "彰化磺溪美展工藝類報名規格備忘：作品須為 2024 
 long_title: "Huang-Si Art Exhibition"
 category: "Reference/Open-Call"
 tags: [徵件簡章, 工藝類, 參考頁面]
+aliases:
+  - notes/open-call/huangsi-art-exhibition
 ---
 
 # 🏆 磺溪美展

@@ -10,6 +10,8 @@ tags:
   - 參考頁面
   - 金壺獎
   - 2026金壺獎
+aliases:
+  - notes/open-call/golden-teapot-award
 ---
 
 # 🏆 臺灣國際金壺獎

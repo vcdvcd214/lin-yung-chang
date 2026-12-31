@@ -12,6 +12,8 @@ tags:
   - 參考頁面
   - 美濃展
   - 2027美濃展
+aliases:
+  - notes/open-call/mino-ceramics-exhibition
 ---
 
 # 🏆 第 14 回國際陶瓷器展美濃（2027）

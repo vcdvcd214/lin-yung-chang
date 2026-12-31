@@ -3,6 +3,8 @@ title: "2026 桃城美展競賽動態"
 description: "第 30 屆嘉義市桃城美展（2026）徵件時程備忘：線上報名 5/1–5/31，複審送件 7/11–7/12。2026 已截止，2027 簡章公告後更新。"
 date: 2026-04-22
 tags: [展覽動態, 桃城美展, 徵件紀錄, 嘉義]
+aliases:
+  - notes/open-call/chiayi-art-exhibition
 ---
 
 # 🎨 2026 第 30 屆桃城美展 (The Art Exhibition Of Chiayi City)

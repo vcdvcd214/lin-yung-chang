@@ -12,6 +12,8 @@ tags:
   - 臺灣陶藝獎
   - 2027臺灣陶藝獎
   - 鶯歌陶瓷博物館
+aliases:
+  - notes/open-call/taiwan-ceramics-award
 ---
 
 # 🏆 2027 臺灣陶藝獎

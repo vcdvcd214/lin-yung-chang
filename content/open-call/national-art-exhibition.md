@@ -12,6 +12,8 @@ tags:
   - 參考頁面
   - 全國美術展
   - 國立臺灣美術館
+aliases:
+  - notes/open-call/national-art-exhibition
 ---
 
 # 🏆 2027 全國美術展（116年全國美術展）

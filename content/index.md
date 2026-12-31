@@ -12,11 +12,11 @@ description: 林永章，陶藝工作者。長年觀察柴燒、手作茶器與�
 
 ### 🏛️ 網站導覽 (Navigation)
 
-| **[[about/index\|👤 關於作者]]** | **[[Gallery/index\|🎨 作品典藏]]** | **[[Library/index\|📚 書籍文獻]]** | **[[exhibitions/index\|🏛️ 展覽經歷]]** | **[[notes/index\|✍️ 工作筆記]]** |
-| :---: | :---: | :---: | :---: | :---: |
-| 十二寒暑，泥火之間。 | 一件一件，慢慢補齊。 | 前人之書，借來的光。 | 走過展場，一一記下。 | 窯邊日常，也記失敗。 |
+| **[[about/index\|👤 關於作者]]** | **[[Gallery/index\|🎨 作品典藏]]** | **[[Library/index\|📚 書籍文獻]]** | **[[exhibitions/index\|🏛️ 展覽經歷]]** | **[[open-call/index\|🗓️ 徵件規格]]** | **[[notes/index\|✍️ 工作筆記]]** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 十二寒暑，泥火之間。 | 一件一件，慢慢補齊。 | 前人之書，借來的光。 | 走過展場，一一記下。 | 國內外賽事與簡章。 | 窯邊日常，也記失敗。 |
 
-🛠️ [[notes/Equipment/index|設備維護]] ｜ 🗓️ [[notes/open-call/index|徵件規格]]
+🛠️ [[notes/Equipment/index|設備維護]]
 
 ---
 
@@ -24,26 +24,26 @@ description: 林永章，陶藝工作者。長年觀察柴燒、手作茶器與�
 
 | 截止日 | 賽事／申請展 | 狀態 | 規格重點 |
 | :--- | :--- | :--- | :--- |
-| **2027-01-20** | **[[notes/open-call/national-art-exhibition\|2027 全國美術展]]** | 🆕 01/06 開報 | 雕塑／綜合媒材，金牌 25 萬 |
-| **2027-01-29** | **[[notes/open-call/mino-ceramics-exhibition\|第 14 回美濃國際陶瓷器展]]** | 🔥 徵件中 | 日本多治見，免費線上報名 |
-| **2027-01-30** | **[[notes/open-call/saint-quentin-la-poterie-residency\|法國陶藝之都 2027 研究與創作駐村]]** | 🔥 徵件中 | 法國南法，補助 5,500 歐元＋免費住宿與工作室 |
-| **2027-02-01** | **[[notes/open-call/yingge-exhibition-application\|鶯歌陶博館 2028 申請展]]** | 🔥 徵件中 | 個展／聯展／策展（2028 檔期） |
-| **2027-03-31** | **[[notes/open-call/taiwan-ceramics-award\|2027 臺灣陶藝獎]]** | 🆕 03/01 開報 | 創作獎 30 萬／實用獎 15 萬 |
+| **2027-01-20** | **[[open-call/national-art-exhibition\|2027 全國美術展]]** | 🆕 01/06 開報 | 雕塑／綜合媒材，金牌 25 萬 |
+| **2027-01-29** | **[[open-call/mino-ceramics-exhibition\|第 14 回美濃國際陶瓷器展]]** | 🔥 徵件中 | 日本多治見，免費線上報名 |
+| **2027-01-30** | **[[open-call/saint-quentin-la-poterie-residency\|法國陶藝之都 2027 研究與創作駐村]]** | 🔥 徵件中 | 法國南法，補助 5,500 歐元＋免費住宿與工作室 |
+| **2027-02-01** | **[[open-call/yingge-exhibition-application\|鶯歌陶博館 2028 申請展]]** | 🔥 徵件中 | 個展／聯展／策展（2028 檔期） |
+| **2027-03-31** | **[[open-call/taiwan-ceramics-award\|2027 臺灣陶藝獎]]** | 🆕 03/01 開報 | 創作獎 30 萬／實用獎 15 萬 |
 
 > [!abstract]- 📦 2026 徵件歸檔＆常態規格對照（2027 Q1 陸續更新，點擊展開）
 > | 期間 | 賽事官方全稱 (Official Name) | 中文名 | 規格備忘 |
 > | :--- | :--- | :--- | :--- |
-> | **03-04月** | **[[notes/open-call/huangsi-art-exhibition\|Huang-Si Art Exhibition]]** | 磺溪美展 | 限新作年份 (113年後) |
-> | **04/01-15** | **[[notes/open-call/da-dun-fine-arts-exhibition\|Da Dun Fine Arts Exhibition]]** | 臺中市大墩美展 | 重量上限 200kg |
-> | **05/15** | **[[notes/open-call/hsinchu-art-exhibition\|Hsinchu Art Exhibition]]** | 新竹美展 | — |
-> | **05/19止** | **[[notes/open-call/taiwan-green-craft\|Taiwan Green Craft]]** | 臺灣綠工藝 | — |
-> | **05/29** | **[[notes/open-call/pingtung-awards\|PingTung Awards]]** | 屏東獎 | — |
-> | **05/31止** | **[[notes/open-call/yushan-fine-arts-award\|Nantou County Yushan Fine Arts Award]]** | 南投玉山獎 | 實體照片 (5x7吋) |
-> | **05/31** | **[[notes/open-call/chiayi-art-exhibition\|The Art Exhibition Of Chiayi City]]** | 嘉義桃城美展 | — |
-> | **06月預計** | **[[notes/open-call/golden-teapot-award\|Taiwan International Golden Teapot Award]]** | 金壺獎 | 機能與柴燒論述 |
-> | **06/30** | **[[notes/open-call/nanying-award\|Nanying Award]]** | 南瀛獎 | — |
+> | **03-04月** | **[[open-call/huangsi-art-exhibition\|Huang-Si Art Exhibition]]** | 磺溪美展 | 限新作年份 (113年後) |
+> | **04/01-15** | **[[open-call/da-dun-fine-arts-exhibition\|Da Dun Fine Arts Exhibition]]** | 臺中市大墩美展 | 重量上限 200kg |
+> | **05/15** | **[[open-call/hsinchu-art-exhibition\|Hsinchu Art Exhibition]]** | 新竹美展 | — |
+> | **05/19止** | **[[open-call/taiwan-green-craft\|Taiwan Green Craft]]** | 臺灣綠工藝 | — |
+> | **05/29** | **[[open-call/pingtung-awards\|PingTung Awards]]** | 屏東獎 | — |
+> | **05/31止** | **[[open-call/yushan-fine-arts-award\|Nantou County Yushan Fine Arts Award]]** | 南投玉山獎 | 實體照片 (5x7吋) |
+> | **05/31** | **[[open-call/chiayi-art-exhibition\|The Art Exhibition Of Chiayi City]]** | 嘉義桃城美展 | — |
+> | **06月預計** | **[[open-call/golden-teapot-award\|Taiwan International Golden Teapot Award]]** | 金壺獎 | 機能與柴燒論述 |
+> | **06/30** | **[[open-call/nanying-award\|Nanying Award]]** | 南瀛獎 | — |
 
-👉 [查看完整徵件資訊目錄與簡章存檔 →](notes/open-call/index)
+👉 [查看完整徵件資訊目錄與簡章存檔 →](open-call/index)
 
 ---
 

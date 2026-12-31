@@ -11,6 +11,8 @@ tags:
   - 參考頁面
   - 鶯歌陶瓷博物館
   - 申請展
+aliases:
+  - notes/open-call/yingge-exhibition-application
 ---
 
 # 🏆 鶯歌陶瓷博物館 2028 申請展（117年）

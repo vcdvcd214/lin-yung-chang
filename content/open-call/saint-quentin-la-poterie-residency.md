@@ -10,6 +10,8 @@ tags:
   - 徵件簡章
   - 歐洲駐村
   - 2027駐村
+aliases:
+  - notes/open-call/saint-quentin-la-poterie-residency
 ---
 
 # 🌍 法國陶藝之都 2027 研究與創作駐村

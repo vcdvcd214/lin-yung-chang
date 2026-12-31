@@ -4,6 +4,8 @@ description: "臺灣綠工藝入選計畫報名規格備忘：作品須臺灣生
 long_title: "Taiwan Green Craft"
 category: "Reference/Open-Call"
 tags: [品牌認證, 綠工藝, 工藝中心, 2026徵選]
+aliases:
+  - notes/open-call/taiwan-green-craft
 ---
 
 # 🌿 2026 臺灣綠工藝認證
