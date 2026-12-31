@@ -26,6 +26,7 @@ description: 林永章，陶藝工作者。長年觀察柴燒、手作茶器與�
 | :--- | :--- | :--- | :--- |
 | **2027-01-20** | **[[notes/open-call/national-art-exhibition\|2027 全國美術展]]** | 🆕 01/06 開報 | 雕塑／綜合媒材，金牌 25 萬 |
 | **2027-01-29** | **[[notes/open-call/mino-ceramics-exhibition\|第 14 回美濃國際陶瓷器展]]** | 🔥 徵件中 | 日本多治見，免費線上報名 |
+| **2027-01-30** | **[[notes/open-call/saint-quentin-la-poterie-residency\|法國陶藝之都 2027 研究與創作駐村]]** | 🔥 徵件中 | 法國南法，補助 5,500 歐元＋免費住宿與工作室 |
 | **2027-02-01** | **[[notes/open-call/yingge-exhibition-application\|鶯歌陶博館 2028 申請展]]** | 🔥 徵件中 | 個展／聯展／策展（2028 檔期） |
 | **2027-03-31** | **[[notes/open-call/taiwan-ceramics-award\|2027 臺灣陶藝獎]]** | 🆕 03/01 開報 | 創作獎 30 萬／實用獎 15 萬 |
 
